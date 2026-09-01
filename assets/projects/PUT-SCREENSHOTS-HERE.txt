@@ -1,0 +1,7 @@
+Drop project screenshots in this folder, then list them in the
+PROJECT_LINKS block inside index.html, e.g.
+
+  proctor: { demo:'', repo:'', media:[
+     'assets/projects/proctor-1.jpg',
+     'assets/projects/proctor-2.jpg'
+  ]}
